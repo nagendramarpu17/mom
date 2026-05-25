@@ -1,0 +1,1 @@
+"""MOM Generator application package."""
